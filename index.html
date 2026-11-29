@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Toolmaker of Fiddletown — A Profile of Dave Dell'Aquila</title>
+<style>
+  :root{
+    --paper:#FFFFFF; --ink:#191713; --muted:#6B665C; --accent:#8E2323; --hair:#E3DED2;
+    --serif:Georgia,"Times New Roman",Times,serif;
+    --display:"Playfair Display",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.72;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  .draftbar{max-width:860px;margin:0 auto;padding:16px 20px 0;display:flex;justify-content:space-between;font-family:var(--sans);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+  .masthead{max-width:860px;margin:22px auto 0;padding:0 20px;text-align:center;border-bottom:3px double var(--ink);padding-bottom:16px}
+  .masthead .brand{font-family:var(--sans);font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--muted)}
+  .masthead .issue{font-family:var(--sans);font-size:11.5px;color:var(--muted);margin-top:6px;letter-spacing:.08em}
+  article{max-width:680px;margin:0 auto;padding:38px 20px 20px}
+  .kicker{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--accent);text-align:center}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(42px,7vw,68px);line-height:1.04;text-align:center;margin:16px 0 14px;letter-spacing:-.01em}
+  .dek{font-size:20px;line-height:1.5;text-align:center;color:#33302A;font-style:italic;max-width:580px;margin:0 auto}
+  .byline{font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;margin:22px 0 6px}
+  .rule{width:54px;height:3px;background:var(--accent);margin:18px auto 30px}
+  p{font-size:18.5px;margin-bottom:20px}
+  p.lede::first-letter{font-family:var(--display);font-size:74px;line-height:.82;float:left;padding:6px 12px 0 0;color:var(--accent);font-weight:700}
+  .dateline{font-family:var(--sans);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+  h2.sub{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin:38px 0 16px;color:var(--ink)}
+  h2.sub::after{content:"";display:block;width:34px;height:2px;background:var(--accent);margin-top:8px}
+  blockquote.pull{font-family:var(--display);font-size:clamp(26px,4.4vw,34px);line-height:1.3;font-style:italic;text-align:center;margin:40px -10px;padding:26px 10px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);color:#24211C}
+  blockquote.pull cite{display:block;font-family:var(--sans);font-style:normal;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+  .filebox{border:1.5px solid var(--ink);padding:20px 22px;margin:34px 0;background:#FBFAF6}
+  .filebox h3{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+  .filebox dl{display:grid;grid-template-columns:130px 1fr;gap:7px 16px;font-size:15.5px;line-height:1.45}
+  .filebox dt{font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+  .filebox dd{font-family:var(--serif)}
+  .photo{margin:36px 0;border:1px solid var(--hair);background:repeating-linear-gradient(45deg,#FAF8F2 0 14px,#F3EFE3 14px 28px);text-align:center;padding:44px 22px}
+  .photo .mark{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .photo .desc{font-family:var(--display);font-style:italic;font-size:20px;margin-top:10px;color:#3A362E}
+  .caption{font-family:var(--sans);font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px;line-height:1.5}
+  .contactline{border-top:3px double var(--ink);margin-top:44px;padding-top:20px;font-size:16.5px;text-align:center}
+  .colophon{font-family:var(--sans);font-size:11.5px;color:var(--muted);text-align:center;letter-spacing:.06em;margin:26px 0 56px;line-height:1.7}
+  @media(max-width:560px){ .filebox dl{grid-template-columns:1fr} blockquote.pull{margin:34px 0} p{font-size:17.5px} }
+</style>
+</head>
+<body>
+
+<div class="draftbar"><span>Private draft — Variation 04 / 04</span><span>Unpublished feature</span></div>
+
+<div class="masthead">
+  <div class="brand">The Design Review</div>
+  <div class="issue">Profiles in Craft · A feature, written as if commissioned — because Dave asked what it would look like</div>
+</div>
+
+<article>
+  <div class="kicker">Profile · The Toolmaker</div>
+  <h1>The Toolmaker<br>of Fiddletown</h1>
+  <p class="dek">He grew up inside the microcomputer revolution, shipped one of the first personal information managers when software came in shrink-wrapped boxes, and spent thirty years designing the tools the rest of us work with. Now, from a cabin in the Sierra foothills, Dave Dell'Aquila is building the strangest and most personal tool of his career: a staff.</p>
+  <div class="byline">By The Editors · Photographs to come</div>
+  <div class="rule"></div>
+
+  <p class="lede"><span class="dateline">Fiddletown, Calif. —</span> The first thing to understand about Dave Dell'Aquila is that the machines were never new to him. Born in Tokyo in 1964, he grew up in Silicon Valley before and during the microcomputer revolution — not adjacent to it, inside it. His father was an early employee at Hewlett-Packard and at Fairchild Semiconductor, which is to say the revolution, in the Dell'Aquila household, had a commute and a briefcase. Other children visited the future on field trips. He ate breakfast in it.</p>
+
+  <p>That formation explains a temperament that colleagues describe, in various wordings, as an inability to leave a bad tool alone. Where most of us grumble at clumsy software and move on, Dell'Aquila appears constitutionally incapable of moving on. He redesigns it. If redesign is impossible, he builds a replacement. If the replacement doesn't exist as a category, he invents the category — a habit with a paper trail going back more than three decades.</p>
+
+  <blockquote class="pull">“Bad tools are not a user failure. They are a design failure — and design failures can be fixed.”<cite>The Dell'Aquila doctrine, paraphrased by everyone who has worked with him</cite></blockquote>
+
+  <h2 class="sub">The First Act, in a Box</h2>
+
+  <p>At UC Davis he assembled an education that reads, in retrospect, like a job description written before the job existed: Computer Science, with Psychology, Sociology, and Art. Systems, minds, groups, beauty. Then, startups — three of them. The third, Rae Technology, produced the work that still anchors his reputation among those who were there: <em>Rae Assist</em>, one of the first free-form personal information managers, and his first commercially sold shrink-wrapped software.</p>
+
+  <p>Rae Assist's heresy was simple and, in the early 1990s, radical. Conventional software filed information the way offices did — one thing, one folder, one place. Rae Assist let you link anything to anything: a person to a project to a note to a date, in many-to-many webs that mirrored how people actually remember. The industry eventually came around to the idea. It took about thirty years.</p>
+
+  <div class="photo" role="img" aria-label="Photograph placeholder">
+    <div class="mark">[ Photograph — to be shot ]</div>
+    <div class="desc">Dell'Aquila at the cabin workbench, a shrink-wrapped Rae Assist box — a pre-production printer's mockup he kept — on the shelf behind him.</div>
+  </div>
+  <p class="caption">No stock photography was used in this profile. The subject's actual artifacts are better than anything a library could lend. Credit: forthcoming.</p>
+
+  <h2 class="sub">The Enterprise Years</h2>
+
+  <p>What followed was the long, unglamorous, essential work of modern software: data-driven enterprise systems and consumer applications, at scale, for companies whose names are shorthand for eras. eBay Motors — including eBay Garage, a natural habitat for a designer who collects vintage cars the way other people collect opinions. WebEx, when meeting online was still a novelty. Cisco. Apple Marcom Interactive, the company's public face. And now Apple again, as a product designer, doing the deep enterprise work that never gets a keynote and runs everything anyway.</p>
+
+  <p>Thirty-plus years in, the through-line is not the logos. It is a preference, visible in every era, for the hard, dense, data-heavy problems — the interfaces where design is not decoration but the difference between a system people can operate and one they merely endure.</p>
+
+  <blockquote class="pull">“Life's too short to drive boring cars.”<cite>His bio, and — those who know him confirm — his actual policy</cite></blockquote>
+
+  <div class="filebox">
+    <h3>The Dell'Aquila File</h3>
+    <dl>
+      <dt>Born</dt><dd>Tokyo, Japan, 1964</dd>
+      <dt>Raised</dt><dd>Silicon Valley, during the microcomputer revolution</dd>
+      <dt>Education</dt><dd>UC Davis — Computer Science; Psychology; Sociology; Art</dd>
+      <dt>Known for</dt><dd>Rae Assist (Rae Technology), among the first free-form personal information managers</dd>
+      <dt>Service</dt><dd>Apple · eBay Motors · WebEx · Cisco · Apple Marcom Interactive</dd>
+      <dt>Currently</dt><dd>Product designer, Apple; based in Fiddletown, California</dd>
+      <dt>Also</dt><dd>Founder, Sports Car Adventures — bespoke vintage driving experiences</dd>
+      <dt>Off duty</dt><dd>Former competitive cyclist and master bicycle mechanic; photographer since the film era</dd>
+    </dl>
+  </div>
+
+  <h2 class="sub">The Fiddletown Chapter</h2>
+
+  <p>Which brings the story to its current, unlikely setting. Fiddletown is a small Gold Country town in Amador County, and from a cabin there — when he is not on the Cupertino side of his week — Dell'Aquila is pursuing the Rae Assist idea to its logical, slightly mad conclusion. If information should link freely, and tools should serve their owner, why should software be an application at all? Why not a <em>staff</em> — a small company of specialized AI assistants, each with a beat, a memory, and a name, running his projects, his newspaper, his routes over the Sierra passes he is methodically crossing, one by one?</p>
+
+  <p>It would be easy to file this as a hobbyist's whimsy, and it would be a mistake. It is the same product instinct that shipped in a box in 1993, applied to the material of 2026: personal software, owned by the person, organized the way a mind works. The shrink-wrap is gone. The idea is identical.</p>
+
+  <div class="photo" role="img" aria-label="Photograph placeholder">
+    <div class="mark">[ Photograph — to be shot ]</div>
+    <div class="desc">Morning in Fiddletown. A vintage sports car under a cover, a bicycle on the wall, and a screen full of buddies reporting for duty.</div>
+  </div>
+  <p class="caption">The Fiddletown bureau. Every profile needs its establishing shot; this one is waiting for its photographer — who will, characteristically, probably be the subject himself.</p>
+
+  <p>Ask him what he is making, at this point in a long career, and the answer is smaller and better than a product pitch. He is making the tools he wishes existed, for a life he has arranged — deliberately, over mountain roads and through three startups and thirty years of other people's software — to be worth organizing. The revolution he grew up inside promised that computers would become personal. Dave Dell'Aquila, characteristically, is still holding it to that promise.</p>
+
+  <div class="contactline">Dave Dell'Aquila can be reached through <a href="https://dellaquila.com">dellaquila.com</a> and at <a href="mailto:dave@dellaquila.com">dave@dellaquila.com</a>. Tips on uncrossed Sierra passes are received with particular gratitude.</div>
+
+  <p class="colophon">This profile is a private concept draft prepared for its subject's review — written in the third person, as the genre requires, and published nowhere. Facts were drawn from the public record of a long career; the affection is the editors' own. · END ·</p>
+</article>
+
+</body>
+</html>
